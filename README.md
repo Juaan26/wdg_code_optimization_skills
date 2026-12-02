@@ -9,6 +9,7 @@ Claude Code skills focused on cutting token and effort cost without losing corre
 | [`indian-sentences`](skills/indian-sentences/SKILL.md) | Terse replies that optimize real tokens: cut structure/narration first, ASCII over rare symbols, keep clarity where misreading costs a redo. |
 | [`better-code`](skills/better-code/SKILL.md) | Smallest complete change (lite/full/ultra): reuse before writing, no unrequested abstractions, finish every caller and test. |
 | [`kpy`](skills/kpy/SKILL.md) | Three rules against common LLM coding mistakes: think before coding, surgical changes, goal-driven execution. |
+| [`lean-screenshots`](skills/lean-screenshots/SKILL.md) | Cut screenshot token cost 80-99%: text snapshots first, small elements at DPR 1, and `shrink.mjs` (sharp) to crop/downscale before Read. Needs `npm install` in the skill folder. |
 | [`modern-web-guidance`](skills/modern-web-guidance/SKILL.md) | Copy of Chrome's modern web guidance skill. Runs a search CLI via `npx`; needs Node and network on first use. |
 | [`chrome-extensions`](skills/chrome-extensions/SKILL.md) | Copy of the companion skill for Chrome extension development. |
 
