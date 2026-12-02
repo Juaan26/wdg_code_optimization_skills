@@ -20,7 +20,7 @@ Only pixel size matters. PNG vs JPEG vs grayscale change file bytes, not tokens.
 
 ## shrink.mjs
 
-Setup once: `cd <this-skill-dir> && npm install` (needs Node; installs `sharp`).
+No setup: the first run installs `sharp` automatically (needs Node and network once).
 
 ```
 node shrink.mjs <in> [out] [--max 1024] [--budget 800] [--crop x,y,w,h] [--trim] [--gray] [--fmt png|jpeg|webp] [--q 85]

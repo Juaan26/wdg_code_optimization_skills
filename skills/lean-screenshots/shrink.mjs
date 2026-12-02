@@ -5,8 +5,20 @@
 // Image tokens (Claude vision docs): ceil(w/28) * ceil(h/28); Claude 4.7+ caps at
 // long edge 2576 px / 4784 tokens (older: 1568 px / 1568 tokens).
 // Format, quality and grayscale do NOT change tokens - only pixel dimensions do.
-import sharp from "sharp";
 import path from "node:path";
+import { execSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+
+// Auto-install: first run does `npm install` in this folder if sharp is missing.
+const here = path.dirname(fileURLToPath(import.meta.url));
+let sharp;
+try {
+  ({ default: sharp } = await import("sharp"));
+} catch {
+  console.error("shrink.mjs: installing sharp (first run only)...");
+  execSync("npm install --silent --no-audit --no-fund", { cwd: here, stdio: ["ignore", "ignore", "inherit"] });
+  ({ default: sharp } = await import("sharp"));
+}
 
 const args = process.argv.slice(2);
 const flag = (n, d) => { const i = args.indexOf(`--${n}`); return i < 0 ? d : (args[i + 1] ?? true); };
