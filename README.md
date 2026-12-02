@@ -9,7 +9,13 @@ Claude Code skills focused on cutting token and effort cost without losing corre
 | [`indian-sentences`](skills/indian-sentences/SKILL.md) | Terse replies that optimize real tokens: cut structure/narration first, ASCII over rare symbols, keep clarity where misreading costs a redo. |
 | [`better-code`](skills/better-code/SKILL.md) | Smallest complete change (lite/full/ultra): reuse before writing, no unrequested abstractions, finish every caller and test. |
 | [`kpy`](skills/kpy/SKILL.md) | Three rules against common LLM coding mistakes: think before coding, surgical changes, goal-driven execution. |
+| [`modern-web-guidance`](skills/modern-web-guidance/SKILL.md) | Copy of Chrome's modern web guidance skill. Runs a search CLI via `npx`; needs Node and network on first use. |
+| [`chrome-extensions`](skills/chrome-extensions/SKILL.md) | Copy of the companion skill for Chrome extension development. |
 
 ## Install
 
 Copy a skill folder into `~/.claude/skills/` (user-wide) or `.claude/skills/` (per project).
+
+## Third-party
+
+`modern-web-guidance` and `chrome-extensions` are copies licensed Apache-2.0 (`modern-web-guidance` adds a freshness check, `LAST_UPDATED.md` and `UPDATE.md`). See [`third_party/modern-web-guidance`](third_party/modern-web-guidance).
